@@ -2,9 +2,11 @@
 
 Editorial single-page Next.js demo for **Lotfy (L O T F Y)** — women's shoes & bags,
 Damanhour stores, delivery across Egypt. Instagram `@lotfybags`, WhatsApp `01040005054`
-(international `201040005054`). **Demo only — not deployed, no real orders/payments.**
-Card payment is a demo option; checkout sends a structured WhatsApp message to
-`wa.me/201040005054`.
+(international `201040005054`). Live demo: https://lotfy-demo.vercel.app
+**Demo only — no real orders/payments are processed.**
+Checkout is a complete on-site flow (contact, address + map pin, governorate
+shipping, COD / InstaPay / card-demo, validation) ending in a confirmation
+screen with an order number; WhatsApp is only a secondary help/follow-up link.
 
 ## Run
 
@@ -57,8 +59,9 @@ Nothing on the site marks prices as estimated — this README is the record.
 - 16-product grid, quick-view modal, full product detail view (color swatches,
   sizes, quantity, related products)
 - Cart drawer + wishlist drawer (persisted in `localStorage`), toast on add
-- Sticky WhatsApp bar; checkout form (name, Egyptian mobile validation,
-  governorate, address, COD / InstaPay / card-demo) → structured `wa.me` message
+- Sticky order/WhatsApp bar; full checkout page (email, Egyptian mobile
+  validation, governorate shipping, address, map pin, COD / InstaPay /
+  card-demo, promo) → confirmation screen with order number
 - Instagram-grid footer section, cream/clay/burgundy editorial styling,
   Fraunces + IBM Plex Sans Arabic via Google Fonts CSS import, mobile-first
 
