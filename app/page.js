@@ -910,6 +910,13 @@ export default function Home() {
           </a>
         </aside>
       </div>
+      {/* phone-only sticky place-order bar: summary sits below the whole form */}
+      <div className="co-sticky">
+        <span className="cs-total"><small>{t.total}</small><b>{fmt(grand)} {t.egp}</b></span>
+        <button onClick={placeOrder} disabled={placing}>
+          {placing ? <><span className="spinner" />{t.placing}</> : t.place}
+        </button>
+      </div>
     </main>
   );
 

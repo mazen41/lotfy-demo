@@ -1,5 +1,7 @@
 import "./globals.css";
 
+export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
+
 export const metadata = {
   title: "L O T F Y — Women's Shoes & Bags | لطفي",
   description:
